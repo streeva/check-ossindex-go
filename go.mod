@@ -1,8 +1,7 @@
 module check-ossindex
 
-go 1.15
+go 1.25
 
-require (
-	github.com/pkg/errors v0.9.1 // indirect
-	github.com/slack-go/slack v0.8.1
-)
+require github.com/slack-go/slack v0.23.1
+
+require github.com/gorilla/websocket v1.5.3 // indirect
